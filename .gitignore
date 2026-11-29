@@ -8,5 +8,4 @@ results/checkpoints/*.pt
 .DS_Store
 .agents
 plan/
-GEMINI.md
 PROJECT_CONTEXT.md
