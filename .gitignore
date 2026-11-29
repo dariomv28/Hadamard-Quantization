@@ -5,6 +5,7 @@ venv/
 .ipynb_checkpoints/
 data/
 results/checkpoints/*.pt
+results/checkpoints/*.npz
 .DS_Store
 .agents
 plan/
