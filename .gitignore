@@ -4,9 +4,7 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 data/
-results/checkpoints/*.pt
-results/checkpoints/*.npz
 .DS_Store
 .agents
 plan/
-PROJECT_CONTEXT.md
+GEMINI.md
